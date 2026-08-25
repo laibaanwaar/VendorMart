@@ -1,0 +1,8 @@
+# Environment files
+.env
+backend/.env
+frontend/.env__pycache__/
+*.py[cod]
+backend/customer.json
+backend/verify_otp.json
+backend/resend_otp.json
